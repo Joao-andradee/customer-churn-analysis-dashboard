@@ -178,25 +178,6 @@ Summarizes key churn drivers, top high-risk segments, and business recommendatio
 
 ---
 
-## Dashboard Preview
-
-### Home Page
-![Home Page](visuals/0.Home Page.png)
-
-### Executive Summary
-![Executive Summary](visuals/1.Executive Summary.png)
-
-### Customer Segmentation
-![Customer Segmentation](visuals/2.Customer Segmentation.png)
-
-### Revenue at Risk
-![Revenue at Risk](visuals/3.Revenue at risk.png)
-
-### Retention Insights
-![Retention Insights](visuals/4.Retention Insights.png)
-
----
-
 ## Notes
 - The Power BI report uses the Chiclet Slicer custom visual.
 - If the slicer does not render correctly, Power BI may prompt you to enable or import the custom visual.
@@ -204,3 +185,4 @@ Summarizes key churn drivers, top high-risk segments, and business recommendatio
 
 ## Contact
 For questions or collaboration, connect with me on LinkedIn.
+
